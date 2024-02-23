@@ -1,4 +1,4 @@
-Welcome to the practica wiki!
+
 | Integrantes | Correo | Rol | 
 |-------------------------|---------------|-------------------------|
 | Nataly Vargas | nvargasq@ucentral.edu.co   | Desarrollador | 
