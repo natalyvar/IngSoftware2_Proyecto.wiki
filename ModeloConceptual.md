@@ -12,3 +12,10 @@
 
 ![image](https://github.com/natalyvar/IngSoftware2_Proyecto/assets/102613047/93679cfd-74c3-4a43-beb8-8a7044d6f495)
 
+| Concepto | Descripción | Observación |
+| ---- | ---- | ---- |
+| Profesor | Representa al docente de la materia que tiene el control de las notas de los estudiantes | N/A |
+| Cortes | Representa a cada corte del semestre | N/A |
+| Estudiantes | Representa a los estudiantes de la asignatura | N/A |
+| Actividades | Representa a las actividades calificables para obtener la nota de cada estudiante | N/A |
+| Materias | Representa a la asignatura que dicte el docente   | N/A |
