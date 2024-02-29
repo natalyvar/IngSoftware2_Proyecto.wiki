@@ -1,6 +1,9 @@
  Código| Descripción | Rol |Usuario funcional|
 | ---- | ---- | ---- |----|
-| RQ-01| El docente deberá registrar las asignaturas designadas por la facultad al inicio del semestre, asignando un código, un nombre y el tiempo establecido para cada corte. | Docente|Propietario|
-| RQ-02| El docente al registrar las asignaturas, deberá cargar la lista de los estudiantes matriculados en cada una de las asignaturas que el docente dictará a lo largo del semestre. Cada estudiante debe poseer un código de identificación junto con su nombre y el correo institucional. | Desarrollador |Propietario|
-| RQ-03 | El docente tendrá a cargo el PDA con trabajos, talleres y parciales, por lo tanto cada actividad tendrá un valor en especial para así poder obtener la nota final de los estudiantes en cada corte | Docente |Propietario|
-| RQ-04 | Se les notificará a los estudiantes por medio del correo institucional cada que el docente suba una actividad a la plataforma | Desarrollador |Propietario|
+| RQ-01| La aplicación debe permitir al docente registrar las asignaturas que dictará en el semestre, incluyendo el código de la asignatura, el nombre y el periodo designado por la facultad. | Docente|Propietario|
+| RQ-02|La aplicación debe permitir al docente registrar la lista de estudiantes matriculados en cada asignatura, identificados con su respectivo código, nombre y correo institucional. | Desarrollador |Propietario|
+| RQ-03 | Cada semestre se divide en tres cortes, cada uno con una valoración en puntos (30, 30 y 40 respectivamente). La aplicación debe permitir al docente gestionar las actividades de cada corte dentro de un periodo establecido. Después de la fecha límite de cada corte, el docente no podrá editar con plena libertad. | Docente |Propietario|
+| RQ-04 | Si el docente necesita modificar algo después de la fecha límite de un corte, debe registrar el motivo de dicha edición. El límite para realizar estas ediciones será de tres días después del cierre del corte. |Propietario|
+| RQ-05 |El docente puede crear actividades a lo largo del corte, cada una con un valor entre 1 punto y el máximo de puntos por corte. La suma de los valores de todas las actividades de un corte no puede superar los puntos de ese corte. Cada actividad debe tener un nombre y un valor asignado por el docente, y se sumará automáticamente para la valoración final del corte. | Docente |Propietario|
+| RQ-06 |El docente puede calificar a cada estudiante con la nota obtenida en cada actividad desarrollada a lo largo del semestre. | Docente |Propietario|
+| RQ-07 |Los estudiantes pueden visualizar el total de actividades hasta el momento con su respectiva calificación. | Docente |Propietario|
