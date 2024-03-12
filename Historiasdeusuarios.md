@@ -8,3 +8,4 @@
 |[HU006](HU006)| Eliminar asignaturas. |Como docente, en caso de que necesite eliminar alguna asignatura por algún motivo, el programa me debe permitir realizarlo.|@natalyvar|
 |[HU007](HU007)| Actualizar nota. |Como docente, requiero poder modificar alguna nota ya existente para cualquier estudiante matriculado en una asignatura durante el corte actual.|@natalyvar|
 |[HU008](HU008)| Eliminar estudiante. |El programa debe poder eliminar algún estudiante matriculado de alguna asignatura.|@natalyvar|
+|[HU009](HU009)| Actualizar actividades. |Como docente, puedo modificar alguna actividad que haya creado, esto puede ser cambiando su valoración o su nombre.|@natalyvar|
