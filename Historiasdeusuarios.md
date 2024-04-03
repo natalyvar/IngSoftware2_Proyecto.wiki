@@ -9,6 +9,6 @@
 |[HU007](HU007)| Actualizar nota. |Como docente, requiero poder modificar alguna nota ya existente para cualquier estudiante matriculado en una asignatura durante el corte actual.|@ACCP26|
 |[HU008](HU008)| Eliminar estudiante. |El programa debe poder eliminar algún estudiante matriculado de alguna asignatura.|@ACCP26|
 |[HU009](HU009)| Actualizar actividades. |Como docente, puedo modificar alguna actividad que haya creado, esto puede ser cambiando su valoración o su nombre.|@ACCP26|
-|[HU010](HU010)| Calcular notas. |Como docente, requiero que el programa haga el calculo de las notas finales, teniendo en cuenta las notas existentes y sus respectivos pesos, correspondientes para cada corte.|@ACCP26|
+|[HU010](HU010)| Calcular notas finales. |Como docente, requiero que el programa haga el calculo de las notas finales, teniendo en cuenta las notas existentes y sus respectivos pesos, correspondientes para cada corte.|@ACCP26|
 |[HU011](HU011)| Listar asignaturas. |Como docente, requiero visualizar el listado de las asignaturas registradas en el semestre correspondiente.|@ACCP26|
 |[HU012](HU012)| Listar estudiantes. |Como docente, requiero visualizar el listado de todos los estudiantes matriculados en cada asignaturas.|@ACCP26|
