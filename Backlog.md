@@ -4,8 +4,8 @@ El siguiente backlog presenta las diferentes historias de usuario a desarrollar 
 
 |Prioridad| Código | Historia| PHU|Sprint 1|Sprint 2|Sprint 3|
 | ---- | ---- | ---- |----|----|----|----|
-|1| [HU001](HU001)| Registrar asignatura | 5 |||||
-|2|**[HU002](HU002)**| **Registrar lista de estudiantes** |**8** ||
+|1| [HU001](HU001)| Registrar asignatura | 8 |||||
+|2|**[HU002](HU002)**| **Registrar lista de estudiantes** |**13** ||
 |3|[HU003](HU003)| Crear actividades para el corte|5 ||
 |4|[HU004](HU004)| Registrar las notas |2 ||
 |5|[HU007](HU007)| Actualizar nota. |2||
