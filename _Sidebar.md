@@ -14,4 +14,4 @@
 
 ----
 **Dailys**
-* [Dailys](Dailys)
+* [Dailys_Sprint1](Dailys Sprint1)
