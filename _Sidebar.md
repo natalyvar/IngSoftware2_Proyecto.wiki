@@ -13,5 +13,5 @@
 * [Diseño UML de la solución](DiseñoUMLdelasolución)
 
 ----
-**Dailys**
+**Sprint 1**
 * [Dailys Sprint1](DailysSprint1)
